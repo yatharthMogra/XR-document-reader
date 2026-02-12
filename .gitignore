@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (large files - download/train locally)
+models/*.pth
+models/*.pt
+
+# Output directory
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmark results (regenerate locally)
+assets/benchmarks/*.csv
